@@ -1,0 +1,11 @@
+# Sayio – Ödevin Kolay Yolu
+
+> 1–8. sınıflar için günlük ödev, ders tekrarı ve alıştırmalar. Çocuklar okulda işledikleri haftayı seçebilir, ödev fotoğrafından benzer işlemler hazırlayabilir ve işlem defterini kullanabilir. Okul öncesi için resimli sorular da vardır.
+
+Geliştirici: KingSmile Studios. Dil: Türkçe. Yaş: 4-14.
+
+## Bağlantılar
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.ahmetercikan.sayio)
+- [Web'de aç](https://ahmetercikan.github.io/Sayio/)
+- [Gizlilik politikası](https://ahmetercikan.github.io/Sayio/gizlilik.html)

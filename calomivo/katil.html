@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>calomivo — Davet · Invite</title><link rel="canonical" href="https://ahmetercikan.github.io/calomivo/privacy.html">
+<meta property="og:type" content="website"><meta property="og:title" content="calomivo — Privacy Policy / Gizlilik Politikası"><meta property="og:description" content="calomivo privacy policy: what we collect, AI meal photo analysis, Apple Health, account deletion. No ads, no tracking."><meta property="og:url" content="https://ahmetercikan.github.io/calomivo/privacy.html"><meta property="og:image" content="https://ahmetercikan.github.io/calomivo/icon.png"><meta name="twitter:card" content="summary">
+<link rel="icon" href="icon.png"><style>:root{--bg:#F5F9F2;--ink:#0B241C;--muted:#566C61;--card:#fff;--edge:#E1EBDC;--acc:#17694D;--lime:#BDF8A4;--forest:#09271F}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 64px}nav a{margin-right:14px;font-weight:700;color:var(--acc)}
+header{display:flex;gap:16px;align-items:center;margin:18px 0}header img{width:88px;height:88px;border-radius:20px}
+h1{margin:0;font-size:30px;line-height:1.15}h2{font-size:19px;margin:0 0 6px;color:var(--acc)}
+.card{background:var(--card);border-radius:18px;padding:18px 20px;margin-top:14px;border:1px solid var(--edge)}
+.muted{color:var(--muted);font-size:15px}a{color:var(--acc)}p,li{margin:6px 0}hr{border:0;border-top:2px dashed var(--edge);margin:40px 0 8px}
+.hero{background:var(--forest);color:#fff;border-radius:26px;padding:28px 24px;margin-top:18px}.hero h1{color:#fff}.hero p{color:#cfe9d8}.hero b{color:var(--lime)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.btn{background:var(--lime);color:var(--forest);font-weight:800;padding:10px 16px;border-radius:999px;text-decoration:none}</style></head><body><main style="text-align:center"><img src="icon.png" alt="calomivo" width="96" height="96" style="border-radius:22px;margin-top:40px">
+<h1 id="h">calomivo</h1><p id="p" class="muted"></p>
+<div class="card"><div class="muted" id="l"></div><div id="code" style="font-size:34px;font-weight:800;letter-spacing:6px;margin:8px 0"></div></div>
+<div class="btns" style="justify-content:center"><a class="btn" id="open" href="#"></a></div>
+<div class="btns" style="justify-content:center"><a class="btn" href="https://apps.apple.com/app/id6845031443">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.ahmetercikan.calomivo">Google Play</a></div>
+<p class="muted" id="s"></p></main>
+<script>
+var q=new URLSearchParams(location.search),e=(q.get('e')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6),a=(q.get('a')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);
+var tr=(navigator.language||'').toLowerCase().indexOf('tr')===0,c=e||a;
+var T=tr?{h:e?'Ekibe katılmaya davet edildin':'Arkadaş olarak davet edildin',p:'calomivo ile haftalık adım yarışına katıl. Kilon ve yediklerin asla paylaşılmaz.',l:e?'Ekip kodu':'Arkadaş kodu',o:'calomivo’da aç',s:'Uygulama yüklü değilse önce yükle, sonra bu sayfaya dönüp “calomivo’da aç”a dokun ya da kodu uygulamada Ekip yarışı ekranına yaz.'}
+:{h:e?'You are invited to join a team':'You are invited as a friend',p:'Join the weekly step challenge on calomivo. Your weight and meals are never shared.',l:e?'Team code':'Friend code',o:'Open in calomivo',s:'If the app isn’t installed, install it first, then come back and tap “Open in calomivo” or enter the code on the Team challenge screen.'};
+document.getElementById('h').textContent=T.h;document.getElementById('p').textContent=T.p;document.getElementById('l').textContent=T.l;
+document.getElementById('code').textContent=c?c.slice(0,3)+' '+c.slice(3):'—';document.getElementById('open').textContent=T.o;document.getElementById('s').textContent=T.s;
+var link='lokma://katil?'+(e?'e='+e:'a='+a);document.getElementById('open').href=link;
+if(c)setTimeout(function(){location.href=link},400);
+</script></body></html>
